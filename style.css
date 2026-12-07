@@ -94,7 +94,7 @@ nav a:hover {
     min-height: 570px;
     background:
         linear-gradient(rgba(45, 29, 45, 0.62), rgba(45, 29, 45, 0.62)),
-        url("images/gedung-perpustakaan.jpeg") center/cover no-repeat;
+        url("gedung-perpustakaan.jpeg") center/cover no-repeat;
 }
 
 .hero-overlay {
